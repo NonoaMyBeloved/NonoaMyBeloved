@@ -15,8 +15,9 @@ Here are some ideas to get you started:
 
 ## 🎓 Software Major at Kookmin University (Enrolled in 2022)
 
-I am currently studying Computer vision, specifically Semantic Segmentation.  
-Inspired by Tesla, which developed autonomous driving using Vision-only.
+Currently studying computer vision, with a particular focus on semantic segmentation.  
+
+Inspired by Tesla's vision-only approach to autonomous driving.
 
 ### Programming Languages
 
