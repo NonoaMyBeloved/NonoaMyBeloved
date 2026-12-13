@@ -25,3 +25,10 @@ Inspired by Tesla's vision-only approach to autonomous driving.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=black)
 
+
+### Research Interests
+
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-252D3D?style=for-the-badge)
+![Semantic Segmentation](https://img.shields.io/badge/Semantic_Segmentation-252D3D?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-252D3D?style=for-the-badge)
+![Autonomous Driving](https://img.shields.io/badge/Autonomous_Driving-252D3D?style=for-the-badge)
