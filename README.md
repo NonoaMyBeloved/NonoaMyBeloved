@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **NonoaMyBeloved/NonoaMyBeloved** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 🎓 Software Major at Kookmin University (Enrolled in 2022) | Former Japanese Studies Major
+
+## I am currently studying Computer vision, specifically Semantic Segmentation.
+
+### Programming Languages
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
