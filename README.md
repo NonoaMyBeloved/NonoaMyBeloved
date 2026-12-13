@@ -13,9 +13,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## 🎓 Software Major at Kookmin University (Enrolled in 2022) | Former Japanese Studies Major
+## 🎓 Software Major at Kookmin University (Enrolled in 2022)
 
-## I am currently studying Computer vision, specifically Semantic Segmentation.
+# I am currently studying Computer vision, specifically Semantic Segmentation.
 
 ### Programming Languages
 
